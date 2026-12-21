@@ -24,6 +24,16 @@ What each release changes, newest first. Phoma shows these notes on its
 About screen, next to an available update and for the version you are running,
 in English or Vietnamese.
 
+### v2.0.1-beta.1 — 2026-12-21
+
+**English**
+
+- **Closing the window**: the X now asks whether to hide Phoma in the tray, where runs and schedules keep going, or to quit. Tick **Don't ask again** to always hide it in the tray; you can change this any time in **Settings**. If you had turned on keeping Phoma in the tray yourself, the X still hides it as before.
+
+**Tiếng Việt**
+
+- **Đóng cửa sổ**: bấm X giờ sẽ hỏi bạn muốn thu Phoma về khay hệ thống, nơi các lượt chạy và lịch vẫn tiếp tục, hay thoát hẳn. Tích **Lần sau không hỏi** để luôn thu về khay; bạn đổi lại được bất cứ lúc nào trong **Cài đặt**. Nếu trước đây bạn đã tự bật chạy tiếp ở khay, bấm X vẫn thu về khay như cũ.
+
 ### v2.0.0 — 2026-11-26
 
 **English**
